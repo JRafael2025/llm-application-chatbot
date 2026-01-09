@@ -1,4 +1,3 @@
-```markdown
 # LLM_application_chatbot
 
 ## Project Description
